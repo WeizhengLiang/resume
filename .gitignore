@@ -1,0 +1,12 @@
+# Only public PDF exports belong in the repository.
+private/
+build/
+.env*
+*.docx
+*.pdf
+!public/*.pdf
+*.zip
+*.log
+.venv/
+__pycache__/
+.DS_Store
