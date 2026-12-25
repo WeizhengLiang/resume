@@ -32,7 +32,6 @@
   },
   "skills": {
     "Languages": "Python, TypeScript, C#, C++",
-    "Tools": "Linux, Docker, Claude Code, Codex, Git, GitHub Actions, unittest, NanoClaw",
-    "Other experience": "Training image and video models on Linux"
+    "Tools": "Linux, Docker, Claude Code, Codex, Git, GitHub Actions, unittest, NanoClaw"
   }
 }
