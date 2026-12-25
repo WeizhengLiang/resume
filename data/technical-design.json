@@ -4,16 +4,19 @@
   "color": "924319",
   "sections": {
     "Game design projects": {
-      "doodle": [
-        "tutorial",
-        "display",
-        "highlights",
-        "simulator"
+      "stars": [
+        "camera",
+        "dialogue",
+        "pipeline"
       ],
       "dance": [
         "interaction",
         "rehearsal",
         "award"
+      ],
+      "doodle": [
+        "tutorial",
+        "highlights"
       ],
       "horror": [
         "game-design",
@@ -23,8 +26,7 @@
     "Professional experience": {
       "masterworks": [
         "dodge",
-        "warning",
-        "preview-api"
+        "warning"
       ],
       "bamboo": [
         "launch"
@@ -32,7 +34,7 @@
     }
   },
   "skills": {
-    "Prototyping": "Unity, C#, Godot, GDScript, Wwise, Excel, Unreal Engine project in C++",
+    "Prototyping": "Unreal Engine 5, C++, Blueprints, Unity, C#, Godot, GDScript, Wwise, Excel",
     "Web and networking": "TypeScript, Svelte, Bun, WebSockets, FishNet, Git"
   }
 }

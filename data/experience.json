@@ -83,6 +83,16 @@
       "url": "https://masterworks-of-horror.itch.io/masterworks-of-horror-the-prologue"
     }
   },
+  "stars": {
+    "name": "Fly Me 2 the Stars",
+    "role": "Technical Designer",
+    "date": "USC · Team of 2 · Spring 2026",
+    "bullets": {
+      "camera": "Built a photo mode in **Unreal Engine 5 with C++ and Blueprints** for a space exploration story. Adjusting the exposure reveals hidden objects, and each photo records the discovery it shows.",
+      "dialogue": "Made the story wait for the player. Dialogue moves on when they enter orbit or photograph a discovery, and they can find each planet’s three discoveries **in any order**.",
+      "pipeline": "Moved dialogue and its triggers into Google Sheets, so scenes could change without a C++ rebuild."
+    }
+  },
   "agent-kit": {
     "name": "Agent Kit",
     "role": "Creator & Developer",
