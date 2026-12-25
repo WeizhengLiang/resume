@@ -8,7 +8,6 @@
         "client",
         "recovery",
         "timer",
-        "tally",
         "drawing"
       ]
     },
