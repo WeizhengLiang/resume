@@ -17,9 +17,7 @@
         "autosave",
         "regression"
       ],
-      "bamboo": [
-        "launch"
-      ]
+      "bamboo": []
     },
     "Developer tools": {
       "dance": [
