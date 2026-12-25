@@ -1,0 +1,38 @@
+{
+  "title": "AI Engineer",
+  "subtitle": "Coding agents and evaluation infrastructure",
+  "color": "563889",
+  "sections": {
+    "Engineering experience": {
+      "masterworks": [
+        "benchmark",
+        "grader",
+        "metrics",
+        "scanner",
+        "evaluation",
+        "linux"
+      ]
+    },
+    "Developer tools": {
+      "agent-kit": [
+        "reviewer",
+        "automation",
+        "checks"
+      ]
+    },
+    "Additional projects": {
+      "horror": [
+        "search",
+        "invitation"
+      ],
+      "nanoclaw": [
+        "docker"
+      ]
+    }
+  },
+  "skills": {
+    "Languages": "Python, TypeScript, C#, C++",
+    "Tools": "Linux, Docker, Claude Code, Codex, Git, GitHub Actions, unittest, NanoClaw",
+    "Other experience": "Training image and video models on Linux"
+  }
+}

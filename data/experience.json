@@ -1,0 +1,108 @@
+{
+  "dance": {
+    "name": "All Good Things",
+    "role": "Gameplay Tools Programmer",
+    "date": "USC thesis team · 2025–26",
+    "bullets": {
+      "sequencer": "Proposed and built a **Unity sequencer** in C# for a webcam dance game. It coordinates poses, animation, dialogue and music across **402 steps in 66 rounds**.",
+      "timing": "Separated pose detection from Wwise beat timing. Players could relax as soon as the camera recognized a pose, and the next move still started on beat.",
+      "jumps": "Worked with choreographers on a Unity tool to **jump to any step** in Play Mode. Each jump canceled pending cues and reconstructed the stage, music intensity and starting pose from the choreography.",
+      "practice": "Reused the jump logic for five practice sections. Players could repeat a missed move or skip ahead as soon as they matched the pose.",
+      "award": "Team award  ·  Audience Choice for Experimental Design, USC Games Expo 2026",
+      "interaction": "Proposed and built the **Unity sequencer** for a webcam dance game. A player can release a pose as soon as the camera recognizes it while the music sets the pace of the next move.",
+      "rehearsal": "Designed practice loops that return players to a missed move and let them skip ahead once they get it right. Choreographers could edit the timing in Excel and test any of **402 steps** in Unity.",
+      "editor": "Built a two-way editor so choreographers could adjust timing in Excel or Unity and jump to any of **402 steps** to test a move against the music."
+    },
+    "link": {
+      "label": "Team page",
+      "url": "https://www.linkedin.com/company/all-good-things-scheherazadegames"
+    }
+  },
+  "masterworks": {
+    "name": "Masterworks Studios",
+    "role": "Co-founder & Technical Designer",
+    "date": "Austin, TX · Jul – Dec 2026",
+    "bullets": {
+      "turns": "Implemented turn order, movement and card effects for a hex-grid RPG in C# and .NET. Players and AI opponents use the same targeting and cost rules.",
+      "previews": "Simulated each card on a copy of the battle. The Godot preview showed damage, movement and costs without changing the live encounter.",
+      "dodge": "Designed a way to **dodge in turn-based combat**. Enemies commit to a target before attacking, so stepping out of reach can force a miss even if another hero is nearby.",
+      "warning": "Reworked attack warnings after QA found players missed them. Moved a thicker red outline inside the yellow selection ring to show both the threat and the selected hero on one hex.",
+      "preview-api": "Connected Godot to the C# simulation through a read-only API. Players could preview a card’s damage and movement without changing the battle.",
+      "replay": "Cut a reference battle save from 61,909 to 13,180 bytes **(79% smaller)** by storing the initial state, random seed and inputs. Checked the game state after each replayed action to catch divergence.",
+      "autosave": "Moved autosave writes to a worker thread in .NET 8. Across 1,500 samples in a reference battle, autosave took **0.84 ms at p99** on the game thread, excluding disk I/O.",
+      "regression": "Built a Python regression suite for coding agents. Each trial starts from a historical bug in an isolated Git worktree and checks the patch against the original failure and previously passing tests.",
+      "benchmark": "Turned past bug fixes into **Python benchmarks for LLM coding agents**. Each task pairs a broken revision with a test that fails there and passes on the known fix.",
+      "grader": "Ran each attempt in a fresh Git worktree. An independent grader applied the reference tests, so a patch could pass AI review and still fail for breaking existing behavior.",
+      "metrics": "Tracked first-attempt success (pass@1), three-run reliability (pass^3), token use and runtime. Fixed a reporting bug where a malformed retry record could hide a missing trial.",
+      "scanner": "Paired **26 rules** with a Claude transcript scanner to flag skipped reviews and unsupported claims. Required a line number and quotation for each model finding and limited spending per call.",
+      "evaluation": "Measured precision and recall by error category and checked agreement across repeated scans. Covered the evaluation tools with **329 tests** across seven Python suites.",
+      "linux": "Ran the studio’s C# combat simulation on **Linux** and used it to test turn-based encounters outside Godot."
+    }
+  },
+  "bamboo": {
+    "name": "Shanghai Bamboo",
+    "role": "Software Engineer Intern",
+    "date": "Aug 2023 – Feb 2024",
+    "bullets": {
+      "launch": "Shipped Unity UI and in-game events for a mobile strategy game. Coordinated implementation with the Chengdu team during the final three weeks before launch."
+    }
+  },
+  "doodle": {
+    "name": "Doodle Cards",
+    "role": "Technical Director",
+    "date": "Spring 2026",
+    "bullets": {
+      "playtest": "Built the shared screen for a drawing game played on phones. Extended the playtest console to simulate **up to six players and 200 battle events** without recruiting a group.",
+      "effects": "Reclaimed pooled projectiles when animations stopped early and redrew trails every third frame, with a final update at the point of impact.",
+      "tutorial": "Designed the first deal to **teach players where to look**. A card travels from the shared display to each phone, where a tap flips it over. Later rounds use a short reminder.",
+      "display": "Built the shared display in Svelte and connected it to phones over WebSockets. A returning player could check whether their vote counted without interrupting the group.",
+      "highlights": "Weighted lead changes and rank shifts so a comeback could win **Play of the Game** over a larger point gain.",
+      "simulator": "Extended the playtest console to simulate two to six players and up to 200 battle events on demand.",
+      "client": "Built the shared display for a multiplayer drawing game. Split client state into nine Svelte modules behind one API and loaded 24 screens on demand.",
+      "recovery": "Implemented **WebSocket recovery** in TypeScript and Bun. Reconnecting players could see whether their vote counted, while the shared screen restored the group’s drawings and battle events.",
+      "timer": "Fixed a race condition that advanced the round twice if a player acted as the timer expired. Added **130 tests** for disconnects, rejoins, screen refreshes and mid-round exits.",
+      "tally": "Cut vote counting from **O(n²) to O(n)** per update with a hash map and cached the result for reconnects.",
+      "drawing": "Switched four drawing surfaces to OffscreenCanvas snapshots and asynchronous PNG export to avoid reading pixels after each stroke."
+    },
+    "link": {
+      "label": "Game overview",
+      "url": "https://www.asa-games.com/doodle-cards/"
+    }
+  },
+  "horror": {
+    "name": "Masterworks of Horror",
+    "role": "Technical Designer",
+    "date": "USC Advanced Games Project · Spring 2026",
+    "bullets": {
+      "search": "Replaced the bot’s single-card rankings with **multi-step search**. It could now play a weaker card first to set up a stronger combination.",
+      "invitation": "Invited to demo the game’s AI opponent at the **2026 IEEE Conference on Games**.",
+      "game-design": "Co-designed cards and the tutorial for a 1v1 game in Unity. Implemented haptic feedback, redesigned replays and gave the bot **multi-step search** to plan card combos."
+    },
+    "link": {
+      "label": "Game",
+      "url": "https://masterworks-of-horror.itch.io/masterworks-of-horror-the-prologue"
+    }
+  },
+  "agent-kit": {
+    "name": "Agent Kit",
+    "role": "Creator & Developer",
+    "date": "Python",
+    "bullets": {
+      "automation": "Created a Python toolkit that takes a GitHub issue through implementation, review and CI with Claude Code and Codex. Used it on two personal projects.",
+      "reviewer": "Wrote a harness that gives **AI reviewers** both clean patches and patches with known defects. It records which changes they block and which rule they cite.",
+      "checks": "Kept advisory comments from blocking merges. Limited automated fixes to two rounds and checked that the reviewed commit still matched the one about to merge."
+    },
+    "link": {
+      "label": "GitHub",
+      "url": "https://github.com/WeizhengLiang/agent-kit"
+    }
+  },
+  "nanoclaw": {
+    "name": "Personal finance agent",
+    "role": "Independent project",
+    "date": "NanoClaw",
+    "bullets": {
+      "docker": "Run a private NanoClaw agent in **Docker** for personal finance tasks."
+    }
+  }
+}

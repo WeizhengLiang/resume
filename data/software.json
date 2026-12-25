@@ -1,0 +1,38 @@
+{
+  "title": "Software Engineer",
+  "subtitle": "Real-time collaboration and developer tools",
+  "color": "22568A",
+  "sections": {
+    "Real-time systems": {
+      "doodle": [
+        "client",
+        "recovery",
+        "timer",
+        "tally",
+        "drawing"
+      ]
+    },
+    "Professional experience": {
+      "masterworks": [
+        "replay",
+        "autosave",
+        "regression"
+      ],
+      "bamboo": [
+        "launch"
+      ]
+    },
+    "Developer tools": {
+      "dance": [
+        "editor"
+      ],
+      "agent-kit": [
+        "automation"
+      ]
+    }
+  },
+  "skills": {
+    "Languages": "TypeScript, Python, C#, C++",
+    "Tools": "Svelte, Bun, WebSockets, .NET 8, Linux, Docker, Git, GitHub Actions, Unity, Claude Code, Codex"
+  }
+}

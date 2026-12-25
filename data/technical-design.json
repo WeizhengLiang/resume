@@ -1,0 +1,38 @@
+{
+  "title": "Technical Game Designer",
+  "subtitle": "Interactive prototypes and player feedback",
+  "color": "924319",
+  "sections": {
+    "Game design projects": {
+      "doodle": [
+        "tutorial",
+        "display",
+        "highlights",
+        "simulator"
+      ],
+      "dance": [
+        "interaction",
+        "rehearsal",
+        "award"
+      ],
+      "horror": [
+        "game-design",
+        "invitation"
+      ]
+    },
+    "Professional experience": {
+      "masterworks": [
+        "dodge",
+        "warning",
+        "preview-api"
+      ],
+      "bamboo": [
+        "launch"
+      ]
+    }
+  },
+  "skills": {
+    "Prototyping": "Unity, C#, Godot, GDScript, Wwise, Excel, Unreal Engine project in C++",
+    "Web and networking": "TypeScript, Svelte, Bun, WebSockets, FishNet, Git"
+  }
+}

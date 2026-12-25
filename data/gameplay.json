@@ -1,0 +1,39 @@
+{
+  "title": "Gameplay Engineer",
+  "subtitle": "Unity, C# and motion controls",
+  "color": "00635A",
+  "sections": {
+    "Motion gameplay": {
+      "dance": [
+        "sequencer",
+        "timing",
+        "jumps",
+        "practice",
+        "award"
+      ]
+    },
+    "Professional experience": {
+      "masterworks": [
+        "turns",
+        "previews"
+      ],
+      "bamboo": [
+        "launch"
+      ]
+    },
+    "Game projects": {
+      "doodle": [
+        "playtest",
+        "effects"
+      ],
+      "horror": [
+        "search",
+        "invitation"
+      ]
+    }
+  },
+  "skills": {
+    "Languages and tools": "C#, C++, TypeScript, Unity Editor, Wwise, Godot, .NET 8, FishNet, Git",
+    "Coursework": "Algorithms (A), Game Engine (A), Computer Animation and Simulation (A), Unreal Engine project in C++"
+  }
+}
