@@ -13,7 +13,7 @@ Each PDF is one page. Choose the role closest to the work you have in mind.
 | Role | Selected work |
 | --- | --- |
 | [Gameplay engineering](public/Weizheng_Liang_gameplay.pdf) | Camera input, beat timing and practice loops in Unity |
-| [Technical game design](public/Weizheng_Liang_technical-design.pdf) | Teaching a party game across phones and a shared display |
+| [Technical game design](public/Weizheng_Liang_technical-design.pdf) | Photo discovery and story pacing in Unreal, and a card tutorial across phones |
 | [Software engineering](public/Weizheng_Liang_software.pdf) | WebSocket recovery, drawing performance and deterministic replay |
 | [AI engineering](public/Weizheng_Liang_ai.pdf) | Grading coding agents against historical bugs and testing AI reviewers |
 
