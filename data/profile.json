@@ -1,0 +1,19 @@
+{
+  "name": "Weizheng Liang",
+  "location": "Los Angeles, CA",
+  "season": "Summer 2027",
+  "linkedin": "https://www.linkedin.com/in/weizhengliang/",
+  "github": "https://github.com/WeizhengLiang",
+  "education": [
+    {
+      "school": "University of Southern California",
+      "degree": "M.S. in Game Design and Development",
+      "date": "Expected May 2028"
+    },
+    {
+      "school": "Rutgers University–New Brunswick",
+      "degree": "B.A. in Computer Science",
+      "date": "Jan 2024"
+    }
+  ]
+}
