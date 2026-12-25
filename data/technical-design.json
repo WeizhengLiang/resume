@@ -6,8 +6,11 @@
     "Game design projects": {
       "stars": [
         "camera",
-        "dialogue",
-        "pipeline"
+        "dialogue"
+      ],
+      "final-spark": [
+        "lab",
+        "sequencer"
       ],
       "dance": [
         "interaction",
@@ -15,8 +18,7 @@
         "award"
       ],
       "doodle": [
-        "tutorial",
-        "highlights"
+        "tutorial"
       ],
       "horror": [
         "game-design",
@@ -25,8 +27,7 @@
     },
     "Professional experience": {
       "masterworks": [
-        "dodge",
-        "warning"
+        "dodge"
       ],
       "bamboo": [
         "launch"
