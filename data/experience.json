@@ -43,9 +43,7 @@
     "name": "Shanghai Bamboo",
     "role": "Software Engineer Intern",
     "date": "Aug 2023 – Feb 2024",
-    "bullets": {
-      "launch": "Shipped Unity UI and in-game events for a mobile strategy game. Coordinated implementation with the Chengdu team during the final three weeks before launch."
-    }
+    "bullets": {}
   },
   "doodle": {
     "name": "Doodle Cards",
