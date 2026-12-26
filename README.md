@@ -40,7 +40,9 @@ The build needs Lato and stops when a PDF uses any other font. On a Mac with Hom
 export FONTCONFIG_FILE="$(brew --prefix)/etc/fonts/fonts.conf"
 ```
 
-The script checks fonts, page count, extracted paragraph order and common contact patterns before replacing the public PDFs. Editable Word files go to the ignored `build/` directory. To build a single track, run `python build.py --role gameplay`. Inspect the rendered page before committing changes. Font and LibreOffice versions can affect wrapping.
+The script checks fonts, page count, extracted paragraph order and common contact patterns before replacing the public PDFs. Editable Word files go to the ignored `build/` directory. To build a single track, run `python build.py --role gameplay`. Inspect the rendered page before committing changes.
+
+LibreOffice 26.8.4.1 on Apple silicon made the PDFs now in `public/`. `pdfinfo` shows this as `LibreOffice 26.8.4.1 (AARCH64)`. Another version of LibreOffice or Lato can break lines in other places.
 
 ### Private application copies
 
