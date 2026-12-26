@@ -2,7 +2,7 @@
   "dance": {
     "name": "All Good Things",
     "role": "Gameplay Tools Programmer",
-    "date": "USC thesis team · 2025–26",
+    "date": "USC thesis team · Sep 2025 – Apr 2026",
     "bullets": {
       "sequencer": "Proposed and built a **Unity sequencer** in C# for a webcam dance game. It coordinated poses, animation, dialogue and music across an expo show of **402 steps in 66 rounds**.",
       "timing": "Separated pose detection from Wwise beat timing in rounds that wait for a pose. Players could relax as soon as the camera recognized it, and the next move still started on beat.",
@@ -21,12 +21,12 @@
   "masterworks": {
     "name": "Masterworks Studios",
     "role": "Co-founder & Technical Designer",
-    "date": "Austin, TX · Jul – Dec 2026",
+    "date": "Austin, TX · Jul 2026 – Dec 2026",
     "bullets": {
       "turns": "Implemented turn order, movement and card effects for a hex-grid RPG in C# and .NET. Players and AI opponents use the same targeting and cost rules.",
       "previews": "Simulated each card on a copy of the battle. The Godot preview showed damage, movement and costs without changing the live encounter.",
       "dodge": "Extended the enemy-intent system so that enemies keep their planned target. **Stepping out of reach forces a miss**, even if another hero is nearby.",
-      "warning": "Reworked attack warnings after QA found players missed them. Moved a thicker red outline inside the yellow selection ring to show both the threat and the selected hero on one hex.",
+      "warning": "Reworked attack warnings that players could miss. Moved a thicker red outline inside the yellow selection ring to show both the threat and the selected hero on one hex.",
       "preview-api": "Connected Godot to the C# simulation through a read-only API. Players could preview a card’s damage and movement without changing the battle.",
       "replay": "Cut a test battle save from 61,909 to 13,180 bytes **(79% smaller)** by storing the authored setup, random seed and inputs instead of battle state. Checked the game state after each replayed action to catch divergence.",
       "autosave": "Moved autosave writes to a worker thread in .NET 8. Across 1,500 samples in a reference battle, autosave took **0.86 ms at p99** on the game thread, excluding disk I/O.",
@@ -34,7 +34,7 @@
       "benchmark": "Turned past merged changes into **Python benchmarks for LLM coding agents**. Each task pairs the earlier revision with a test that fails there and passes on the known change.",
       "grader": "Ran each attempt in a fresh Git worktree. An independent grader applied the reference tests, so a patch could pass AI review and still fail for breaking existing behavior.",
       "metrics": "Tracked first-attempt success (pass@1), three-run reliability (pass^3), token use and runtime. Fixed a reporting bug where a malformed retry record could hide a missing trial.",
-      "scanner": "Paired **26 rules** for command mistakes with a Claude transcript scanner that flags skipped reviews and unsupported claims. Required a line number and quotation for each model finding and limited spending per call.",
+      "scanner": "Paired **26 rules** for command mistakes with a Claude transcript scanner that flags skipped reviews and unsupported claims. Required a line number and quotation for each finding and capped spending.",
       "evaluation": "Built a checker that reports precision and recall by error category and agreement across repeated scans. Covered the evaluation tools with **329 tests** across seven Python suites.",
       "linux": "Ran the studio’s C# combat simulation on **Linux** and used it to test turn-based encounters outside Godot."
     }
@@ -48,7 +48,7 @@
   "doodle": {
     "name": "Doodle Cards",
     "role": "Technical Director",
-    "date": "Spring 2026",
+    "date": "Feb 2026 – May 2026",
     "bullets": {
       "playtest": "Extended the team's developer toolbar for a drawing game played on phones, with mock data for **two to six players** and a visual stress test of up to 200 battle cards.",
       "effects": "Reclaimed pooled projectiles when animations stopped early and redrew trails every third frame, with a final update at the point of impact.",
@@ -70,7 +70,7 @@
   "horror": {
     "name": "Masterworks of Horror",
     "role": "Technical Designer",
-    "date": "USC Advanced Games Project · Spring 2026",
+    "date": "USC Advanced Games Project · Jan 2026 – Oct 2026",
     "bullets": {
       "search": "Added **two-play lookahead search** to the hardest bots. They can play a weaker card first to set up a stronger combination.",
       "invitation": "Invited to demo the game’s AI opponent at the **2026 IEEE Conference on Games**.",
@@ -84,7 +84,7 @@
   "stars": {
     "name": "Fly Me 2 the Stars",
     "role": "Technical Designer",
-    "date": "USC · Team of 2 · Spring 2026",
+    "date": "USC · Team of 2 · Feb 2026 – May 2026",
     "bullets": {
       "camera": "Built a photo mode in **Unreal Engine 5 with C++ and Blueprints** for a space exploration story. Adjusting the exposure reveals hidden objects, and each photo records the discovery it shows.",
       "dialogue": "Made the story wait for the player. Dialogue moves on when they enter orbit or photograph a discovery, and they can find each planet’s three discoveries **in any order**.",
@@ -105,18 +105,10 @@
       "url": "https://github.com/WeizhengLiang/agent-kit"
     }
   },
-  "nanoclaw": {
-    "name": "Personal finance agent",
-    "role": "Independent project",
-    "date": "NanoClaw",
-    "bullets": {
-      "docker": "Run a private NanoClaw agent in **Docker** for personal finance tasks."
-    }
-  },
   "final-spark": {
     "name": "Final Spark",
     "role": "Technical Director",
-    "date": "MFA thesis · 2026–27",
+    "date": "MFA thesis · May 2026 – Present",
     "bullets": {
       "lab": "Built a **design lab** in Unity for the first card-battler version. Designers could edit a Google Sheet, reload it in place and replay the same battle to compare.",
       "sequencer": "Built a drag-and-drop editor so designers could order fights and rewards **without code**."
@@ -124,6 +116,14 @@
     "link": {
       "label": "Web prototype",
       "url": "https://final-spark-games.github.io/Summer-Prototype/"
+    }
+  },
+  "moh-player": {
+    "name": "Game-playing AI for Masterworks of Horror",
+    "role": "Machine Learning",
+    "date": "Oct 2026",
+    "bullets": {
+      "training": "Trained an AI to play a 1v1 card game with behavior cloning and reinforcement learning (PPO). Its win rate against the game's hardest bot rose from **26.5% to 45.4%** over 392 test matches."
     }
   }
 }

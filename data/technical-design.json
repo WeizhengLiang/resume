@@ -35,7 +35,7 @@
     }
   },
   "skills": {
-    "Prototyping": "Unreal Engine 5, C++, Blueprints, Unity, C#, Godot, GDScript, Wwise, Excel",
-    "Web and networking": "TypeScript, Svelte, Bun, WebSockets, FishNet, Git"
+    "Tools": "Unreal Engine 5, C++, Blueprints, Unity, C#, Godot, GDScript, Wwise, Excel, TypeScript, FishNet, Git",
+    "Coursework": "Data Structures, Algorithms, Game Engine, Computer Animation and Simulation"
   }
 }

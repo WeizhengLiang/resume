@@ -1,13 +1,13 @@
 {
   "name": "Weizheng Liang",
   "location": "Los Angeles, CA",
-  "season": "Summer 2027",
+  "season": "Summer 2027 internship",
   "linkedin": "https://www.linkedin.com/in/weizhengliang/",
   "github": "https://github.com/WeizhengLiang",
   "education": [
     {
       "school": "University of Southern California",
-      "degree": "M.S. in Game Design and Development",
+      "degree": "M.S. in Game Design and Development, GPA 3.94",
       "date": "Expected May 2028"
     },
     {
@@ -15,5 +15,6 @@
       "degree": "B.A. in Computer Science",
       "date": "Jan 2024"
     }
-  ]
+  ],
+  "portfolio": "https://weizhengliang.github.io/"
 }
