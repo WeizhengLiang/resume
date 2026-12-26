@@ -15,6 +15,8 @@ Each change has one issue, one branch and one PR.
 
 Run the commands that `.github/workflows/ci.yml` runs. The README lists them.
 
+`ci` runs `python build.py --check` first. It fails when the text of a PDF in `public/` does not match the data. If it fails, run `python build.py` and commit the PDFs that the check names.
+
 ## What reviewers check
 
 Reviewers check each PR against the Done check in its issue. They also apply `.github/review-lens.md` on `main`. That file says who judges the work in the real world and which checks that person applies.

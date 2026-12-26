@@ -49,8 +49,8 @@ The commands below use `ai`. Put the role that you need in its place.
 3. Restore each PDF whose resume did not change: `git restore public/Weizheng_Liang_ai.pdf`
 4. Commit the other rebuilt PDFs in `public/` with the data. Do not commit pictures. Describe the visible change in the PR.
 
-`ci` builds the resumes, but it does not compare them with the committed PDFs.
-It can be green when a PDF in `public/` is out of date.
+`python build.py --check` applies the checks below to the PDFs in `public/`. It changes no file and needs no LibreOffice.
+`ci` runs it, and fails when the text of a PDF does not match the data. The check does not compare link addresses, colors or layout.
 
 ## What the build checks
 
@@ -58,7 +58,7 @@ It can be green when a PDF in `public/` is out of date.
 
 - Each PDF uses only the Lato font. If not, read Build in [README.md](README.md).
 - Each resume fits on one page.
-- The PDF has all the text, in the right order.
+- The PDF has exactly the text in the data, in the same order. Spaces and line breaks do not count.
 - The data files and the PDFs have no text that looks like an email address or a phone number.
 
 The contact check does not know every phone number format. Read the text yourself too.

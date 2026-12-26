@@ -40,7 +40,15 @@ The build needs Lato and stops when a PDF uses any other font. On a Mac with Hom
 export FONTCONFIG_FILE="$(brew --prefix)/etc/fonts/fonts.conf"
 ```
 
-The script checks fonts, page count, extracted paragraph order and common contact patterns before replacing the public PDFs. Editable Word files go to the ignored `build/` directory. To build a single track, run `python build.py --role gameplay`. Inspect the rendered page before committing changes.
+Before it replaces the public PDFs, the script checks fonts, page count and common contact patterns, and that the text of each PDF matches the data. Editable Word files go to the ignored `build/` directory. To build a single track, run `python build.py --role gameplay`. Inspect the rendered page before committing changes.
+
+To check the PDFs already in `public/`, run this command:
+
+```sh
+python build.py --check
+```
+
+It applies the same checks, changes no file and does not need LibreOffice. It names each PDF that fails. To fix one, run `python build.py` and commit the result. `ci` runs this check before the build. The check does not compare link addresses, colors or layout.
 
 LibreOffice 26.8.4.1 on Apple silicon made the PDFs now in `public/`. `pdfinfo` shows this as `LibreOffice 26.8.4.1 (AARCH64)`. Another version of LibreOffice or Lato can break lines in other places.
 
