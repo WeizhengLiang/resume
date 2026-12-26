@@ -20,6 +20,9 @@
       "bamboo": []
     },
     "Developer tools": {
+      "prime-engine": [
+        "path"
+      ],
       "dance": [
         "editor"
       ],

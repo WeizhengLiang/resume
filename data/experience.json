@@ -28,9 +28,9 @@
       "dodge": "Extended the enemy-intent system so that enemies keep their planned target. **Stepping out of reach forces a miss**, even if another hero is nearby.",
       "warning": "Reworked attack warnings that players could miss. Moved a thicker red outline inside the yellow selection ring to show both the threat and the selected hero on one hex.",
       "preview-api": "Connected Godot to the C# simulation through a read-only API. Players could preview a card’s damage and movement without changing the battle.",
-      "replay": "Cut a test battle save from 61,909 to 13,180 bytes **(79% smaller)** by storing the authored setup, random seed and inputs instead of battle state. Checked the game state after each replayed action to catch divergence.",
+      "replay": "Cut a test battle save from 61,909 to 13,180 bytes **(79% smaller)** by storing the authored setup, random seed and inputs instead of battle state. Checked the state after each replayed action.",
       "autosave": "Moved autosave writes to a worker thread in .NET 8. Across 1,500 samples in a reference battle, autosave took **0.86 ms at p99** on the game thread, excluding disk I/O.",
-      "regression": "Built a Python regression suite for coding agents. Each trial starts from the code before a past merged change, in an isolated Git worktree, and checks the patch against that change's tests and previously passing tests.",
+      "regression": "Built a Python regression suite for coding agents. Each trial starts from the code before a past merged change, in an isolated Git worktree, and checks the patch against new and existing tests.",
       "benchmark": "Turned past merged changes into **Python benchmarks for LLM coding agents**. Each task pairs the earlier revision with a test that fails there and passes on the known change.",
       "grader": "Ran each attempt in a fresh Git worktree. An independent grader applied the reference tests, so a patch could pass AI review and still fail for breaking existing behavior.",
       "metrics": "Tracked first-attempt success (pass@1), three-run reliability (pass^3), token use and runtime. Fixed a reporting bug where a malformed retry record could hide a missing trial.",
@@ -124,6 +124,28 @@
     "date": "Oct 2026",
     "bullets": {
       "training": "Trained an AI to play a 1v1 card game with behavior cloning and reinforcement learning (PPO). Its win rate against the game's hardest bot rose from **26.5% to 45.4%** over 392 test matches."
+    }
+  },
+  "dungball": {
+    "name": "Dungball Domination",
+    "role": "Gameplay Programmer",
+    "date": "Ludum Dare 56 · Oct 2024",
+    "bullets": {
+      "growth": "A player asked for a ball that grows. Within a week I changed the rules: **the ball grows when it collects dung and shrinks as it rolls**.",
+      "rank": "Placed **67th for Humor** among 1,478 games in a 72-hour jam, with a team of 10."
+    },
+    "link": {
+      "label": "Game page",
+      "url": "https://ldjam.com/events/ludum-dare/56/dungball-domination"
+    }
+  },
+  "prime-engine": {
+    "name": "Prime Engine extension",
+    "role": "Engine Programmer",
+    "date": "USC Game Engine course · Sep 2025 – Nov 2025",
+    "bullets": {
+      "path": "Added **A* pathfinding in C++** to a course engine. Soldiers search a navmesh of 1,600 triangles, go around obstacles and follow a smoothed path.",
+      "physics": "Wrote gravity, sphere-to-box collision and camera culling, with debug lines to check each one in the scene."
     }
   }
 }

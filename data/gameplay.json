@@ -20,8 +20,11 @@
       "bamboo": []
     },
     "Game projects": {
+      "prime-engine": [
+        "path",
+        "physics"
+      ],
       "doodle": [
-        "playtest",
         "effects"
       ],
       "horror": [

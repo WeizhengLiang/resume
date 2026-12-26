@@ -6,24 +6,24 @@
     "Game design projects": {
       "stars": [
         "camera",
-        "dialogue",
-        "pipeline"
+        "dialogue"
       ],
       "final-spark": [
-        "lab",
-        "sequencer"
+        "lab"
       ],
       "dance": [
         "interaction",
         "rehearsal",
         "award"
       ],
+      "dungball": [
+        "growth",
+        "rank"
+      ],
       "doodle": [
-        "tutorial",
-        "highlights"
+        "tutorial"
       ],
       "horror": [
-        "game-design",
         "invitation"
       ]
     },
