@@ -4,6 +4,7 @@ import json
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 import unicodedata
 from pathlib import Path
@@ -160,20 +161,35 @@ def check(pdf, doc, public):
     if raw.count("\f") != 1:
         raise ValueError(f"{pdf.name} must fit on one page")
     if public and CONTACT.search(raw):
-        raise ValueError("Possible contact details in a public résumé")
-    actual, cursor = compact(raw), 0
-    for p in doc.paragraphs:
-        content = compact("".join(t.text or "" for t in p._p.xpath(".//w:t")))
-        start = actual.find(content, cursor)
-        if start < 0:
-            raise ValueError(f"{pdf.name} lost or reordered a paragraph")
-        cursor = start + len(content)
+        raise ValueError(f"{pdf.name} has possible contact details")
+    expected = "".join(t.text or "" for p in doc.paragraphs for t in p._p.xpath(".//w:t"))
+    if compact(raw) != compact(expected):
+        raise ValueError(f"{pdf.name} does not match the data: "
+                         "text is missing, extra, changed or in another order")
+
+
+def check_published(docs):
+    """Return an error for each PDF in public/ that fails a check."""
+    errors = []
+    for path, doc in docs:
+        pdf = ROOT / "public" / path.with_suffix(".pdf").name
+        try:
+            check(pdf, doc, True)
+            print("Matches the data:", pdf)
+        except subprocess.CalledProcessError:
+            errors.append(f"{pdf.name} is missing or is not a readable PDF")
+        except ValueError as error:
+            errors.append(str(error))
+    return [f"{error}. Run `python build.py` and commit the result." for error in errors]
 
 
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--role", choices=LAYOUT, help="Build only this role")
-    cli.add_argument("--private", action="store_true", help="Use private/contact.json")
+    cli.add_argument("--role", choices=LAYOUT, help="Build or check only this role")
+    mode = cli.add_mutually_exclusive_group()
+    mode.add_argument("--private", action="store_true", help="Use private/contact.json")
+    mode.add_argument("--check", action="store_true",
+                      help="Compare the PDFs in public/ with the data, and change no file")
     args = cli.parse_args()
     contact = None
     if args.private:
@@ -184,13 +200,18 @@ def main():
         for source in (ROOT / "data").glob("*.json"):
             if CONTACT.search(source.read_text(encoding="utf-8")):
                 cli.error(f"Check {source.name} for private contact details")
+    keys = [args.role] if args.role else LAYOUT
+    if args.check:
+        with tempfile.TemporaryDirectory() as tmp:
+            errors = check_published([render(k, Path(tmp), None) for k in keys])
+        sys.exit("\n".join(errors) or None)
     out = ROOT / ("private/exports" if args.private else "public")
     words = out if args.private else ROOT / "build"
     out.mkdir(exist_ok=True, parents=True)
     words.mkdir(exist_ok=True, parents=True)
     with tempfile.TemporaryDirectory() as tmp:
         folder = Path(tmp)
-        docs = [render(k, folder, contact) for k in ([args.role] if args.role else LAYOUT)]
+        docs = [render(k, folder, contact) for k in keys]
         subprocess.run(["soffice", "-env:UserInstallation=" + (folder / "lo").as_uri(),
                         "--headless", "--convert-to", "pdf", "--outdir", str(folder),
                         *(str(path) for path, _ in docs)], check=True, stdout=subprocess.PIPE)
