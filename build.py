@@ -144,7 +144,18 @@ def compact(s):
     return "".join(unicodedata.normalize("NFKC", s).split())
 
 
+def check_fonts(name, listing):
+    """Raise unless every font in the output of pdffonts is Lato."""
+    # Skip the two header lines and drop the subset prefix, as in BAAAAA+Lato-Bold.
+    fonts = [re.sub(r"^[A-Z]{6}\+", "", line.split()[0]) for line in listing.splitlines()[2:]]
+    if not fonts or any(font.split("-")[0] != "Lato" for font in fonts):
+        raise ValueError(f"{name} must use only Lato, found: {', '.join(fonts) or 'no fonts'}. "
+                         "See Build in README.md")
+
+
 def check(pdf, doc, public):
+    # Check fonts first, because a wrong font can also cause the page and text errors below.
+    check_fonts(pdf.name, subprocess.check_output(["pdffonts", str(pdf)]).decode())
     raw = subprocess.check_output(["pdftotext", "-layout", str(pdf), "-"]).decode()
     if raw.count("\f") != 1:
         raise ValueError(f"{pdf.name} must fit on one page")

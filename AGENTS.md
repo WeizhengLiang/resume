@@ -40,6 +40,7 @@ It can be green when a PDF in `public/` is out of date.
 
 `build.py` stops with an error, and leaves `public/` as it was, when one of these checks fails:
 
+- Each PDF uses only the Lato font. If not, read Build in [README.md](README.md).
 - Each resume fits on one page.
 - The PDF has all the text, in the right order.
 - The data files and the PDFs have no text that looks like an email address or a phone number.
