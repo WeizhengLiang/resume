@@ -3,7 +3,7 @@
   "subtitle": "Coding agents and evaluation infrastructure",
   "color": "563889",
   "sections": {
-    "Engineering experience": {
+    "Professional experience": {
       "masterworks": [
         "benchmark",
         "grader",
@@ -21,17 +21,18 @@
       ]
     },
     "Additional projects": {
+      "moh-player": [
+        "training"
+      ],
       "horror": [
         "search",
         "invitation"
-      ],
-      "nanoclaw": [
-        "docker"
       ]
     }
   },
   "skills": {
     "Languages": "Python, TypeScript, C#, C++",
-    "Tools": "Linux, Docker, Claude Code, Codex, Git, GitHub Actions, unittest, NanoClaw"
+    "Tools": "Linux, Docker, Claude Code, Codex, Git, GitHub Actions, unittest",
+    "Coursework": "Data Structures, Algorithms, Software Methodology, Computer Architecture"
   }
 }

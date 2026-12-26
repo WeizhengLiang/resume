@@ -30,6 +30,7 @@
   },
   "skills": {
     "Languages": "TypeScript, Python, C#, C++",
-    "Tools": "Svelte, Bun, WebSockets, .NET 8, Linux, Docker, Git, GitHub Actions, Unity, Claude Code, Codex"
+    "Tools": "Svelte, Bun, WebSockets, .NET 8, Linux, Docker, Git, GitHub Actions, Unity, Claude Code, Codex",
+    "Coursework": "Data Structures, Algorithms, Software Methodology, Computer Architecture"
   }
 }

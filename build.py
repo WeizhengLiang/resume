@@ -101,6 +101,8 @@ def render(key, folder, contact):
     text(p, "LinkedIn", 10.6, True, accent, profile["linkedin"])
     text(p, "      ")
     text(p, "GitHub", 10.6, True, accent, profile["github"])
+    text(p, "      ")
+    text(p, "Portfolio", 10.6, True, accent, profile["portfolio"])
     heading("Education")
     for i, school in enumerate(profile["education"]):
         p = paragraph(14, 1 if i else 5.2)
@@ -131,7 +133,7 @@ def render(key, folder, contact):
     heading("Technical skills")
     for i, (label, value) in enumerate(role["skills"].items()):
         p = paragraph(13.6, 1 if i else 5)
-        text(p, label + "    ", 10.45, True, accent)
+        text(p, label + ":  ", 10.45, True, accent)
         text(p, value, 10.45)
     path = folder / f"Weizheng_Liang_{key}.docx"
     doc.save(path)

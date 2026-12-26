@@ -4,7 +4,7 @@ USC M.S. in Game Design and Development · Expected May 2028 · Los Angeles
 
 I build games and developer tools. For a webcam dance game, I built a sequencer that lets choreographers test one move in the middle of a song. For coding agents, I turned past bugs into tests that can reject a patch even after an AI reviewer approves it.
 
-[LinkedIn](https://www.linkedin.com/in/weizhengliang/) · [GitHub](https://github.com/WeizhengLiang) · [Agent Kit](https://github.com/WeizhengLiang/agent-kit)
+[LinkedIn](https://www.linkedin.com/in/weizhengliang/) · [GitHub](https://github.com/WeizhengLiang) · [Portfolio](https://weizhengliang.github.io/) · [Agent Kit](https://github.com/WeizhengLiang/agent-kit)
 
 ## Résumés
 
