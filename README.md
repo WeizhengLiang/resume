@@ -25,7 +25,7 @@ For a new application, compare the job description with the evidence in the expe
 
 ### Build
 
-Use Python 3.10 or later, LibreOffice Writer (`soffice`), Poppler (`pdftotext`) and Lato Regular and Bold. On Ubuntu or Debian the system packages are `libreoffice-writer poppler-utils fonts-lato python3-venv`.
+Use Python 3.10 or later, LibreOffice Writer (`soffice`), Poppler (`pdftotext` and `pdffonts`) and Lato Regular and Bold. On Ubuntu or Debian the system packages are `libreoffice-writer poppler-utils fonts-lato python3-venv`.
 
 ```sh
 python3 -m venv .venv
@@ -34,7 +34,13 @@ python -m pip install -r requirements.txt
 python build.py
 ```
 
-The script checks page count, extracted paragraph order and common contact patterns before replacing the public PDFs. Editable Word files go to the ignored `build/` directory. To build a single track, run `python build.py --role gameplay`. Inspect the rendered page before committing changes. Font and LibreOffice versions can affect wrapping.
+The build needs Lato and stops when a PDF uses any other font. On a Mac with Homebrew, LibreOffice may not find Lato even when it is installed. If that happens, run this command and build again:
+
+```sh
+export FONTCONFIG_FILE="$(brew --prefix)/etc/fonts/fonts.conf"
+```
+
+The script checks fonts, page count, extracted paragraph order and common contact patterns before replacing the public PDFs. Editable Word files go to the ignored `build/` directory. To build a single track, run `python build.py --role gameplay`. Inspect the rendered page before committing changes. Font and LibreOffice versions can affect wrapping.
 
 ### Private application copies
 
