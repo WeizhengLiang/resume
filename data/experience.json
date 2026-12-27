@@ -1,7 +1,7 @@
 {
   "dance": {
     "name": "All Good Things",
-    "role": "Gameplay Tools Programmer",
+    "role": "Engineer, Gameplay Tools",
     "date": "USC thesis team · Sep 2025 – Apr 2026",
     "bullets": {
       "sequencer": "Proposed and built a **Unity sequencer** in C# for a webcam dance game. It coordinated poses, animation, dialogue and music across an expo show of **402 steps in 66 rounds**.",
@@ -11,11 +11,14 @@
       "award": "Team award  ·  Audience Choice for Experimental Design, USC Games Expo 2026",
       "interaction": "Proposed and built the **Unity sequencer** for a webcam dance game. A player can release a pose as soon as the camera recognizes it while the music sets the pace of the next move.",
       "rehearsal": "Built the first practice loop, which returns players to a missed move. Worked with choreographers on tools to edit timing in a spreadsheet and test any of **402 steps** in Unity.",
-      "editor": "Worked with choreographers on CSV import and export between spreadsheets and Unity, and built a tool to jump to any of **402 steps** to test a move against the music."
+      "editor": "Worked with choreographers on CSV import and export between spreadsheets and Unity, and built a tool to jump to any of **402 steps** to test a move against the music.",
+      "show": "Built the **Unity sequencer that runs a webcam dance show**: 402 steps of poses, animation and music.",
+      "choreographers": "Gave choreographers a spreadsheet for the timing and a tool to test any step in Unity.",
+      "tracking": "Rebuilt the **body tracking input**, which sends poses from a webcam through TouchDesigner to Unity."
     },
     "link": {
-      "label": "Team page",
-      "url": "https://www.linkedin.com/company/all-good-things-scheherazadegames"
+      "label": "Game page",
+      "url": "https://wangbern.github.io/Scheherazade-Games/allgoodthings/"
     }
   },
   "masterworks": {
@@ -36,13 +39,22 @@
       "metrics": "Tracked first-attempt success (pass@1), three-run reliability (pass^3), token use and runtime. Fixed a reporting bug where a malformed retry record could hide a missing trial.",
       "scanner": "Paired **26 rules** for command mistakes with a Claude transcript scanner that flags skipped reviews and unsupported claims. Required a line number and quotation for each finding and capped spending.",
       "evaluation": "Built a checker that reports precision and recall by error category and agreement across repeated scans. Covered the evaluation tools with **329 tests** across seven Python suites.",
-      "linux": "Ran the studio’s C# combat simulation on **Linux** and used it to test turn-based encounters outside Godot."
+      "linux": "Ran the studio’s C# combat simulation on **Linux** and used it to test turn-based encounters outside Godot.",
+      "lead": "**Led the engineering of The Last Page**, a tactical card game: rules, saves, content pipeline and designer tools.",
+      "engine": "Rebuilt its C# battle engine as **21 modules in 10 layers**, and wrote the contract for every game screen.",
+      "importer": "Built the importer that brought **206 cards** from the designers’ spreadsheets into the game.",
+      "grading": "Turned past bugs into **tests that grade AI coding agents**, independent of any AI reviewer.",
+      "target": "Made enemies commit to a target, so **stepping out of reach forces a miss**."
+    },
+    "link": {
+      "label": "Studio site",
+      "url": "https://masterworks-studios.com/"
     }
   },
   "bamboo": {
     "name": "Shanghai Bamboo",
     "role": "Software Engineer Intern",
-    "date": "Aug 2023 – Feb 2024",
+    "date": "Shanghai · Aug 2023 – Nov 2023",
     "bullets": {}
   },
   "doodle": {
@@ -60,7 +72,8 @@
       "recovery": "Built the **rejoin protocol** on top of the team's WebSocket reconnect, in TypeScript and Bun. Returning players could see whether they had voted, while the shared screen restored drawings and battle events.",
       "timer": "Fixed a timer bug that could advance the round repeatedly after a battle. Wrote **130 tests** for disconnects, rejoins, screen refreshes and mid-game exits.",
       "tally": "Replaced a nested vote count with a single pass, and cached the drawings sent to reconnecting players.",
-      "drawing": "Moved undo history on four drawing surfaces to OffscreenCanvas snapshots, which removed a full pixel read per stroke, and made PNG export asynchronous."
+      "drawing": "Moved undo history on four drawing surfaces to OffscreenCanvas snapshots, which removed a full pixel read per stroke, and made PNG export asynchronous.",
+      "rejoin": "Led the shared screen of a multiplayer drawing game in Svelte. Built the **rejoin protocol**, with 130 tests."
     },
     "link": {
       "label": "Game overview",
@@ -73,8 +86,9 @@
     "date": "USC Advanced Games Project · Jan 2026 – Oct 2026",
     "bullets": {
       "search": "Added **two-play lookahead search** to the hardest bots. They can play a weaker card first to set up a stronger combination.",
-      "invitation": "Invited to demo the game’s AI opponent at the **2026 IEEE Conference on Games**.",
-      "game-design": "Co-designed cards and built part of the tutorial for a 1v1 Unity game. Added haptic feedback, made replays reproduce matches reliably, and gave the hardest bots **two-play lookahead** to plan combos."
+      "invitation": "Team invited to demo the AI opponent at the 2026 IEEE Conference on Games.",
+      "game-design": "Co-designed cards and built part of the tutorial for a 1v1 Unity game. Added haptic feedback, made replays reproduce matches reliably, and gave the hardest bots **two-play lookahead** to plan combos.",
+      "bots": "Added two-play lookahead to the hardest bots. Trained an AI from **26.5% to 45.4%** wins against them."
     },
     "link": {
       "label": "Game",
@@ -88,7 +102,12 @@
     "bullets": {
       "camera": "Built a photo mode in **Unreal Engine 5 with C++ and Blueprints** for a space exploration story. Adjusting the exposure reveals hidden objects, and each photo records the discovery it shows.",
       "dialogue": "Made the story wait for the player. Dialogue moves on when they enter orbit or photograph a discovery, and they can find each planet’s three discoveries **in any order**.",
-      "pipeline": "Moved dialogue and its triggers into Google Sheets, so scenes could change without a C++ rebuild."
+      "pipeline": "Moved dialogue and its triggers into Google Sheets, so scenes could change without a C++ rebuild.",
+      "photo": "Built a photo mode in **Unreal Engine 5, C++ and Blueprints**. Changing the exposure reveals hidden objects."
+    },
+    "link": {
+      "label": "Game and trailer",
+      "url": "https://weizhengliang.itch.io/fly-me-2-the-stars"
     }
   },
   "agent-kit": {
@@ -131,7 +150,7 @@
     "role": "Gameplay Programmer",
     "date": "Ludum Dare 56 · Oct 2024",
     "bullets": {
-      "growth": "A player asked for a ball that grows. Within a week I changed the rules: **the ball grows when it collects dung and shrinks as it rolls**.",
+      "growth": "A player asked for a ball that grows. Changed the rules within a week: **the ball grows when it collects dung and shrinks as it rolls**.",
       "rank": "Placed **67th for Humor** among 1,478 games in a 72-hour jam, with a team of 10."
     },
     "link": {
@@ -146,6 +165,49 @@
     "bullets": {
       "path": "Added **A* pathfinding in C++** to a course engine. Soldiers search a navmesh of 1,600 triangles, go around obstacles and follow a smoothed path.",
       "physics": "Wrote gravity, sphere-to-box collision and camera culling, with debug lines to check each one in the scene."
+    }
+  },
+  "xrlab": {
+    "name": "XR Lab, USC Iovine and Young Academy",
+    "role": "Research Assistant",
+    "date": "Jan 2026 – Jun 2026",
+    "bullets": {
+      "devices": "Connected Unity to **Apple Vision Pro and Meta Quest 3**. Recorded motion capture in Vicon Shogun.",
+      "headsets": "Integrated Unity projects with mixed reality headsets, **Apple Vision Pro and Meta Quest 3**.",
+      "mocap": "Recorded **motion capture with Vicon Shogun** and cleaned up the data for use in Unity.",
+      "lab": "Tutored students in Unity and XR, and managed the lab’s equipment."
+    }
+  },
+  "linghe": {
+    "name": "Linghe Tech.",
+    "role": "Software Engineer Intern",
+    "date": "Hangzhou · Nov 2023 – Feb 2024",
+    "link": {
+      "label": "Wudao Fengyun",
+      "url": "https://www.taptap.cn/app/312927"
+    },
+    "bullets": {}
+  },
+  "bilin": {
+    "name": "Bilin Planet",
+    "role": "Software Engineer Intern",
+    "date": "Shenzhen · Feb 2023 – Apr 2023",
+    "bullets": {}
+  },
+  "tabletop": {
+    "name": "Cookin’ Granny and Deep Space Escape",
+    "role": "Designer & Producer",
+    "date": "USC · Teams of 4 · Sep – Oct 2025",
+    "bullets": {
+      "made": "Made most of the **cards and boards by hand** for two board games. Tested five versions of Cookin’ Granny in one week, and the team turned a prison escape into one shopping cart that everybody steers."
+    }
+  },
+  "more": {
+    "name": "More projects",
+    "role": "Team and solo",
+    "date": "2024 – 2026",
+    "bullets": {
+      "list": "**Agent Kit** (AI coding workflow), **Prime Engine** (C++ pathfinding and collision), **Remfall** (co-op networking), **Dungball Domination** (67th for Humor among 1,478 jam games), **Knock Knock Alien Is Here** (lead), **Inner Investor** (lead), **PolySpell** and a **melee combat system** (solo), and three **board games** (designer, producer)."
     }
   }
 }

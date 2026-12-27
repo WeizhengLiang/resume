@@ -15,7 +15,7 @@ Each change has one issue, one branch and one PR.
 
 Run the commands that `.github/workflows/ci.yml` runs. The README lists them.
 
-`ci` runs `python build.py --check` first. It fails when the text of a PDF in `public/` does not match the data. If it fails, run `python build.py` and commit the PDFs that the check names.
+`ci` runs `python build.py --check` first. It fails when the text of `public/Weizheng_Liang_Resume.pdf` does not match the data. In that case, run `python build.py` and commit the PDF. The check also fails when `public/` holds any other PDF. Remove that PDF.
 
 ## What reviewers check
 

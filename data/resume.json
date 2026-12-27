@@ -1,0 +1,46 @@
+{
+  "title": "Gameplay Programmer and Technical Designer",
+  "subtitle": "Systems, tools and game AI",
+  "color": "22568A",
+  "sections": {
+    "Experience": {
+      "masterworks": [
+        "lead",
+        "engine",
+        "importer",
+        "grading"
+      ],
+      "xrlab": [
+        "devices"
+      ],
+      "linghe": [],
+      "bamboo": [],
+      "bilin": []
+    },
+    "Projects": {
+      "dance": [
+        "show",
+        "choreographers",
+        "award"
+      ],
+      "doodle": [
+        "rejoin"
+      ],
+      "horror": [
+        "bots",
+        "invitation"
+      ],
+      "stars": [
+        "photo"
+      ],
+      "more": [
+        "list"
+      ]
+    }
+  },
+  "skills": {
+    "Engines and code": "Unity, Unreal Engine 5, Godot, C#, C++, TypeScript, Python",
+    "Tools": "Blueprints, .NET 8, Svelte, WebSockets, Wwise, Vicon Shogun, TouchDesigner, Git, Claude Code, Codex",
+    "Languages": "English, Mandarin, Cantonese"
+  }
+}
